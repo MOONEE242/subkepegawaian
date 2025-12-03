@@ -1,0 +1,1 @@
+// This file is deprecated. Chat functionality is now integrated into LetterGenerator.tsx
